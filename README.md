@@ -25,8 +25,16 @@
 
 ### 命令行
 
+从 GitHub Release 预构建包安装（无需本机 Git）：
+
 ```
-dsh plugin add github:52huangyechao/ai-video-studio
+dsh plugin --profile desktop add https://github.com/52huangyechao/ai-video-studio/releases/download/v1.0.0/ai-video-studio-1.0.0.tgz
+```
+
+也可从源码安装（需要本机已安装 Git）：
+
+```
+dsh plugin --profile desktop add github:52huangyechao/ai-video-studio
 ```
 
 ### 本地源码（开发）
