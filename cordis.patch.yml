@@ -1,0 +1,3 @@
+- insert:
+    - id: ai-video-studio
+      name: '@local/ai-video-studio'
